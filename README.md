@@ -1,17 +1,15 @@
 ## About Me
 
-I build at the intersection of AI and software engineering — not just to ship features, but to ship systems that think.
+I'm a 360° engineer with an unhealthy curiosity for new tech, complex systems, and difficult shit that gives my brain cells those insane dopamine hits. I love diving into things I don't understand, figuring out how they work, and going so deep down technical rabbit holes that I forget time even exists.
 
-I'm a Full-Stack AI Engineer and consultant operating across freelance engagements.
+**You'll probably** find me arguing over architecture decisions on whiteboards with my homies or deep in production chaos, where shit breaks, time is limited, and the whole team goes all in to get things fixed. That's where the real fun begins.
+Usually powered by Spotify, WhisperFlow, coffee, a vape, and my personal squad of AI coding agents.
 
-**Focus**
-- Deep focus on LLMs, RAG pipelines, AI Agents, and autonomous reasoning systems
-- Designing cloud-native, containerized architectures on AWS with Terraform & Kubernetes
-- Building production web crawlers, data ingestion platforms, and HITL workflows
-- Open to AI engineering problems, consulting engagements, and meaningful collaborations
-- AI business consulting & business automation — n8n, GoHighLevel
+**Night owl, sleep-deprived, workaholic. Definitely not designed for routines or the 9–5 rat race. Eww.**
 
-**Open To:** AI consulting · Full-stack contracts · Agentic system architecture · Freelance automation
+**Build shit. Break shit. Figure shit out. Repeat.**
+
+**Open To:** AI consulting · Full-stack contracts · Agentic system architecture 
 <br/>
 <br/>
 
