@@ -1,6 +1,6 @@
 ## About Me
 
-I'm a 360° engineer with an unhealthy curiosity for new tech, complex systems, and difficult shit that gives my brain cells those insane dopamine hits. I love diving into things I don't understand, figuring out how they work, and going so deep down technical rabbit holes that I forget time even exists.
+I'm a 360° engineer with an unhealthy curiosity for new tech, complex systems, and difficult shit that gives my brain cells those insane dopamine hits. 
 
 **You'll probably** find me arguing over architecture decisions on whiteboards with my homies or deep in production chaos, where shit breaks, time is limited, and the whole team goes all in to get things fixed. That's where the real fun begins.
 Usually powered by Spotify, WhisperFlow, coffee, a vape, and my personal squad of AI coding agents.
