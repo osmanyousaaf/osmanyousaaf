@@ -5,9 +5,8 @@ I'm a 360° engineer with an unhealthy curiosity for new tech, complex systems, 
 **You'll probably** find me arguing over architecture decisions on whiteboards with my homies or deep in production chaos, where shit breaks, time is limited, and the whole team goes all in to get things fixed. That's where the real fun begins.
 Usually powered by Spotify, WhisperFlow, coffee, a vape, and my personal squad of AI coding agents.
 
-**Night owl, sleep-deprived, workaholic. Definitely not designed for routines or the 9–5 rat race. Eww.**
 
-**Build shit. Break shit. Figure shit out. Repeat.**
+**Spotify, caffeine, a little nicotine and my agentic AI squad by my side.**
 
 **Open To:** AI consulting · Full-stack contracts · Agentic system architecture 
 <br/>
