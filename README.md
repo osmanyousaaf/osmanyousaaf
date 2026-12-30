@@ -6,7 +6,7 @@ I'm a 360° engineer with an unhealthy curiosity for new tech, complex systems, 
 Usually powered by Spotify, WhisperFlow, coffee, a vape, and my personal squad of AI coding agents.
 
 
-**Spotify, caffeine, a little nicotine and my agentic AI squad by my side.**
+**Spotify, caffeine, a little nicotine and my agentic AI squad by my side these are minor pre-requisites.**
 
 **Open To:** AI consulting · Full-stack contracts · Agentic system architecture 
 <br/>
