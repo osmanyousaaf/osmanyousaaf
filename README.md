@@ -3,8 +3,6 @@
 I'm a 360° engineer with an unhealthy curiosity for new tech, complex systems, and difficult shit that gives my brain cells those insane dopamine hits. 
 
 **You'll probably** find me arguing over architecture decisions on whiteboards with my homies or deep in production chaos, where shit breaks, time is limited, and the whole team goes all in to get things fixed. That's where the real fun begins.
-Usually powered by Spotify, WhisperFlow, coffee, a vape, and my personal squad of AI coding agents.
-
 
 **Spotify, caffeine, a little nicotine and my agentic AI squad by my side these are minor pre-requisites.**
 
